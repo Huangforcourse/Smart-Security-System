@@ -1,0 +1,4 @@
+gpiozero
+Flask
+requests
+python-dotenv
